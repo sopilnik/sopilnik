@@ -14,8 +14,7 @@ no code, no build, no CI and no deploy. A push to `main` publishes the new text.
 None: the repository has no source files.
 
 ## Security
-- Trust boundaries: none here. Nothing in the repository runs; GitHub renders the Markdown.
-- Roles and access matrix: one role, the account owner, who alone writes to the repository.
-- Public entry points: `README.md`, on the profile page and in the repository.
-- Classes of data: public text about the owner's work and links to public pages. No personal data of anyone else.
-- Secrets: none.
+Nothing in the repository runs: GitHub renders the Markdown, so there is no trust boundary here and no secret. Only
+the account owner can write to the repository. `README.md` is the one public entry point, read on the profile page
+and in the repository itself. It holds public text about the owner's work and links to public pages, and no personal
+data of anyone else.
